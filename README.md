@@ -2,6 +2,8 @@
 
 Paintbrush is a simple paint program for the Mac, in the spirit of the classic MacPaint and Microsoft Paint. This repository is a modified version of [Paintbrush 2.1](https://sourceforge.net/projects/paintbrush/) by Michael Schreiber, updated to build and run on current Macs.
 
+![Paintbrush with its toolbox and a drawing window showing two rectangles](docs/screenshot.png)
+
 ## Download
 
 Get the latest version from the [Releases page](https://github.com/jerryabramson/paintbrush-arm64/releases). The app is signed and notarized by Apple.

@@ -8,6 +8,8 @@ Paintbrush is a simple paint program for the Mac, in the spirit of the classic M
 
 Get the latest version from the [Releases page](https://github.com/jerryabramson/paintbrush-arm64/releases). The app is signed and notarized by Apple.
 
+Unzip the download and drag Paintbrush to your Applications folder.
+
 **Requirements:** a Mac with Apple silicon, running macOS 27 or later.
 
 Automatic updates aren't set up for this version, so check the Releases page for new ones.

@@ -51,8 +51,12 @@
 
 
 // Instead of doing the regular drawing, we're kicking it up a notch!  Bam!
-- (void)drawRect:(NSRect)rect
+- (void)drawRect:(NSRect)dirtyRect
 {
+	// Always draw relative to our bounds. Since macOS 14, views don't clip to their 
+	//  bounds by default, so the dirty rect can be much larger than the well itself.
+	NSRect rect = [self bounds];
+	
 	if (isHovered) 
 		rect = NSInsetRect(rect, 3.0, 3.0);
 	else

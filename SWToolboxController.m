@@ -103,6 +103,15 @@
 }
 
 
+- (void)windowDidLoad
+{
+	[super windowDidLoad];
+	
+	// The tool icons were designed for a light panel, and are hard to see in Dark Mode
+	[[self window] setAppearance:[NSAppearance appearanceNamed:NSAppearanceNameAqua]];
+}
+
+
 // Called externally at times
 - (void)updateInfo
 {
